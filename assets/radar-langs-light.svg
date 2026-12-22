@@ -6,22 +6,22 @@
 <polygon points="220.0,98.8 294.7,141.9 294.7,228.1 220.0,271.2 145.3,228.1 145.3,141.9" fill="none" stroke="#d0d7de" stroke-width="1"/>
 <polygon points="220.0,70.0 319.6,127.5 319.6,242.5 220.0,300.0 120.4,242.5 120.4,127.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
 <line x1="220" y1="185" x2="220.0" y2="70.0" stroke="#d0d7de"/>
-<text x="220.0" y="43.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#24292f">TypeScript</text>
+<text x="220.0" y="43.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#24292f">JavaScript</text>
 <line x1="220" y1="185" x2="319.6" y2="127.5" stroke="#d0d7de"/>
-<text x="342.5" y="114.3" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#24292f">JavaScript</text>
+<text x="342.5" y="114.3" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#24292f">Python</text>
 <line x1="220" y1="185" x2="319.6" y2="242.5" stroke="#d0d7de"/>
-<text x="342.5" y="255.7" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#24292f">Python</text>
+<text x="342.5" y="255.7" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#24292f">Jupyter Notebook</text>
 <line x1="220" y1="185" x2="220.0" y2="300.0" stroke="#d0d7de"/>
-<text x="220.0" y="326.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#24292f">CSS</text>
+<text x="220.0" y="326.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#24292f">TypeScript</text>
 <line x1="220" y1="185" x2="120.4" y2="242.5" stroke="#d0d7de"/>
-<text x="97.5" y="255.7" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#24292f">HTML</text>
+<text x="97.5" y="255.7" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#24292f">CSS</text>
 <line x1="220" y1="185" x2="120.4" y2="127.5" stroke="#d0d7de"/>
-<text x="97.5" y="114.3" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#24292f">Dockerfile</text>
-<polygon points="220.0,70.0 233.9,176.9 226.0,188.4 220.0,191.9 220.0,185.0 220.0,185.0" fill="#1f6feb" fill-opacity="0.35" stroke="#58a6ff" stroke-width="2.5"/>
+<text x="97.5" y="114.3" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#24292f">C++</text>
+<polygon points="220.0,70.0 317.6,128.7 299.7,231.0 220.0,251.7 198.1,197.7 211.0,179.8" fill="#1f6feb" fill-opacity="0.35" stroke="#58a6ff" stroke-width="2.5"/>
 <circle cx="220.0" cy="70.0" r="4" fill="#58a6ff"/>
-<circle cx="233.9" cy="176.9" r="4" fill="#58a6ff"/>
-<circle cx="226.0" cy="188.4" r="4" fill="#58a6ff"/>
-<circle cx="220.0" cy="191.9" r="4" fill="#58a6ff"/>
-<circle cx="220.0" cy="185.0" r="4" fill="#58a6ff"/>
-<circle cx="220.0" cy="185.0" r="4" fill="#58a6ff"/>
+<circle cx="317.6" cy="128.7" r="4" fill="#58a6ff"/>
+<circle cx="299.7" cy="231.0" r="4" fill="#58a6ff"/>
+<circle cx="220.0" cy="251.7" r="4" fill="#58a6ff"/>
+<circle cx="198.1" cy="197.7" r="4" fill="#58a6ff"/>
+<circle cx="211.0" cy="179.8" r="4" fill="#58a6ff"/>
 </svg>
